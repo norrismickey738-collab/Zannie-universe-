@@ -146,3 +146,11 @@ input::placeholder {
   background: #79518f;
   border: 1px solid #f5c6ec;
 }
+
+.nexora-mark {
+  text-align: center;
+  padding: 18px 10px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  opacity: 0.65;
+}
